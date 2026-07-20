@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #143d35;
+  --color-moss: #286154;
+  --color-lime: #d9f99d;
+  --color-canvas: #f7f7f2;
+  --color-clay: #f1ebe1;
+  --font-sans: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: #f7f7f2; color: #143d35; }
+button, input { font: inherit; }
+button { cursor: pointer; }
